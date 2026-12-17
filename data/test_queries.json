@@ -1,0 +1,362 @@
+[
+    {
+        "id": 1,
+        "category": "семья",
+        "query": "Семейная итальянская пиццерия до 1000 рублей",
+        "params": {
+            "cuisine": "итальянская",
+            "budget": 1000,
+            "place_type": "пиццерия",
+            "preferences": ["семейн"]
+        },
+        "relevant_ids": [22, 75]
+    },
+    {
+        "id": 2,
+        "category": "семья",
+        "query": "Семейный ресторан без ограничений по кухне и бюджету",
+        "params": {
+            "cuisine": null,
+            "budget": null,
+            "place_type": "ресторан",
+            "preferences": ["семейн"]
+        },
+        "relevant_ids": [7, 19, 80]
+    },
+    {
+        "id": 3,
+        "category": "семья",
+        "query": "Грузинское место для семейного обеда до 2000",
+        "params": {
+            "cuisine": "грузинская",
+            "budget": 2000,
+            "place_type": null,
+            "preferences": ["семейн"]
+        },
+        "relevant_ids": [7]
+    },
+    {
+        "id": 4,
+        "category": "семья",
+        "query": "Семейная бургерная до 800 рублей",
+        "params": {
+            "cuisine": "американская",
+            "budget": 800,
+            "place_type": "бургерная",
+            "preferences": ["семейн"]
+        },
+        "relevant_ids": [50]
+    },
+    {
+        "id": 5,
+        "category": "семья",
+        "query": "Спокойный семейный ресторан до 1500 рублей",
+        "params": {
+            "cuisine": null,
+            "budget": 1500,
+            "place_type": "ресторан",
+            "preferences": ["семейн", "спокойн"]
+        },
+        "relevant_ids": [19]
+    },
+    {
+        "id": 6,
+        "category": "вдвоём",
+        "query": "Для встречи вдвоём хочется уютную кофейню с десертами",
+        "params": {
+            "cuisine": "десерты",
+            "budget": null,
+            "place_type": "кофейня",
+            "preferences": ["уют"]
+        },
+        "relevant_ids": [25, 73]
+    },
+    {
+        "id": 7,
+        "category": "вдвоём",
+        "query": "Для свидания хочется ресторан с летней террасой",
+        "params": {
+            "cuisine": null,
+            "budget": null,
+            "place_type": "ресторан",
+            "preferences": ["террас"]
+        },
+        "relevant_ids": [9, 12, 69]
+    },
+    {
+        "id": 8,
+        "category": "вдвоём",
+        "query": "Уютный ресторан для ужина вдвоём до 2200 рублей",
+        "params": {
+            "cuisine": null,
+            "budget": 2200,
+            "place_type": "ресторан",
+            "preferences": ["уют"]
+        },
+        "relevant_ids": [3, 17]
+    },
+    {
+        "id": 9,
+        "category": "вдвоём",
+        "query": "Для встречи вдвоём спокойный ресторан, бюджет неважен",
+        "params": {
+            "cuisine": null,
+            "budget": null,
+            "place_type": "ресторан",
+            "preferences": ["спокойн"]
+        },
+        "relevant_ids": [5, 16, 19]
+    },
+    {
+        "id": 10,
+        "category": "вдвоём",
+        "query": "Для свидания кафе с мягким светом и музыкой до 2000",
+        "params": {
+            "cuisine": null,
+            "budget": 2000,
+            "place_type": "кафе",
+            "preferences": ["уют", "музык"]
+        },
+        "relevant_ids": [91]
+    },
+    {
+        "id": 11,
+        "category": "друзья",
+        "query": "Грузинский ресторан с живой музыкой для друзей",
+        "params": {
+            "cuisine": "грузинская",
+            "budget": null,
+            "place_type": "ресторан",
+            "preferences": ["музык"]
+        },
+        "relevant_ids": [11]
+    },
+    {
+        "id": 12,
+        "category": "друзья",
+        "query": "Паб для компании до 2000 рублей",
+        "params": {
+            "cuisine": null,
+            "budget": 2000,
+            "place_type": "паб",
+            "preferences": []
+        },
+        "relevant_ids": [44, 66]
+    },
+    {
+        "id": 13,
+        "category": "друзья",
+        "query": "Ресторан с живой музыкой до 4000 рублей",
+        "params": {
+            "cuisine": null,
+            "budget": 4000,
+            "place_type": "ресторан",
+            "preferences": ["музык"]
+        },
+        "relevant_ids": [11, 69]
+    },
+    {
+        "id": 14,
+        "category": "друзья",
+        "query": "Японский суши-бар для друзей до 1500",
+        "params": {
+            "cuisine": "японская",
+            "budget": 1500,
+            "place_type": "суши-бар",
+            "preferences": []
+        },
+        "relevant_ids": [21, 58]
+    },
+    {
+        "id": 15,
+        "category": "друзья",
+        "query": "Праздничный банкетный зал для компании",
+        "params": {
+            "cuisine": null,
+            "budget": null,
+            "place_type": "банкетный зал",
+            "preferences": ["празднич"]
+        },
+        "relevant_ids": [4, 54, 55]
+    },
+    {
+        "id": 16,
+        "category": "бюджет",
+        "query": "Столовая с домашней едой до 500 рублей",
+        "params": {
+            "cuisine": "домашняя",
+            "budget": 500,
+            "place_type": "столовая",
+            "preferences": []
+        },
+        "relevant_ids": [51, 95]
+    },
+    {
+        "id": 17,
+        "category": "бюджет",
+        "query": "Восточная кухня до 600 рублей",
+        "params": {
+            "cuisine": "восточная",
+            "budget": 600,
+            "place_type": null,
+            "preferences": []
+        },
+        "relevant_ids": [63, 82]
+    },
+    {
+        "id": 18,
+        "category": "бюджет",
+        "query": "Пиццерия до 800 рублей",
+        "params": {
+            "cuisine": "итальянская",
+            "budget": 800,
+            "place_type": "пиццерия",
+            "preferences": []
+        },
+        "relevant_ids": [68, 75, 77]
+    },
+    {
+        "id": 19,
+        "category": "бюджет",
+        "query": "Недорогое кафе с домашней кухней до 400 рублей",
+        "params": {
+            "cuisine": "домашняя",
+            "budget": 400,
+            "place_type": "кафе",
+            "preferences": []
+        },
+        "relevant_ids": [51, 87]
+    },
+    {
+        "id": 20,
+        "category": "бюджет",
+        "query": "Фастфуд до 600 рублей, кухня любая",
+        "params": {
+            "cuisine": null,
+            "budget": 600,
+            "place_type": "фастфуд",
+            "preferences": []
+        },
+        "relevant_ids": [63, 72, 82, 93]
+    },
+    {
+        "id": 21,
+        "category": "кухня",
+        "query": "Грузинская кухня до 1500 рублей",
+        "params": {
+            "cuisine": "грузинская",
+            "budget": 1500,
+            "place_type": null,
+            "preferences": []
+        },
+        "relevant_ids": [5, 8, 61, 74]
+    },
+    {
+        "id": 22,
+        "category": "кухня",
+        "query": "Японская кухня без ограничений по цене",
+        "params": {
+            "cuisine": "японская",
+            "budget": null,
+            "place_type": null,
+            "preferences": []
+        },
+        "relevant_ids": [20, 21, 47, 58, 59]
+    },
+    {
+        "id": 23,
+        "category": "кухня",
+        "query": "Европейский ресторан до 1500 рублей",
+        "params": {
+            "cuisine": "европейская",
+            "budget": 1500,
+            "place_type": "ресторан",
+            "preferences": []
+        },
+        "relevant_ids": [5, 6, 58, 85, 99]
+    },
+    {
+        "id": 24,
+        "category": "кухня",
+        "query": "Кавказская кухня до 1000 рублей",
+        "params": {
+            "cuisine": "кавказская",
+            "budget": 1000,
+            "place_type": null,
+            "preferences": []
+        },
+        "relevant_ids": [98, 101]
+    },
+    {
+        "id": 25,
+        "category": "кухня",
+        "query": "Русская кухня без ограничения бюджета",
+        "params": {
+            "cuisine": "русская",
+            "budget": null,
+            "place_type": null,
+            "preferences": []
+        },
+        "relevant_ids": [4, 52, 62, 85]
+    },
+    {
+        "id": 26,
+        "category": "атмосфера",
+        "query": "Уютная кофейня без ограничения бюджета",
+        "params": {
+            "cuisine": null,
+            "budget": null,
+            "place_type": "кофейня",
+            "preferences": ["уют"]
+        },
+        "relevant_ids": [25, 27, 28, 30, 36, 73]
+    },
+    {
+        "id": 27,
+        "category": "атмосфера",
+        "query": "Тихая кофейня, цена неважна",
+        "params": {
+            "cuisine": null,
+            "budget": null,
+            "place_type": "кофейня",
+            "preferences": ["тих"]
+        },
+        "relevant_ids": [32]
+    },
+    {
+        "id": 28,
+        "category": "атмосфера",
+        "query": "Спокойное кафе до 1500 рублей",
+        "params": {
+            "cuisine": null,
+            "budget": 1500,
+            "place_type": "кафе",
+            "preferences": ["спокойн"]
+        },
+        "relevant_ids": [5, 57, 100]
+    },
+    {
+        "id": 29,
+        "category": "атмосфера",
+        "query": "Уютное место с грузинской кухней без ограничения бюджета",
+        "params": {
+            "cuisine": "грузинская",
+            "budget": null,
+            "place_type": null,
+            "preferences": ["уют"]
+        },
+        "relevant_ids": [3, 5, 8, 18, 61]
+    },
+    {
+        "id": 30,
+        "category": "атмосфера",
+        "query": "Уютное место со свежей выпечкой, тип заведения неважен",
+        "params": {
+            "cuisine": "выпечка",
+            "budget": null,
+            "place_type": null,
+            "preferences": ["уют"]
+        },
+        "relevant_ids": [28, 38, 71, 83]
+    }
+]

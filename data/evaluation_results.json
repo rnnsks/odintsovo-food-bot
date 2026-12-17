@@ -1,0 +1,1104 @@
+{
+    "test_queries_count": 30,
+    "k": 5,
+    "results": {
+        "baseline": {
+            "summary": {
+                "precision_at_5": 0.3267,
+                "recall_at_5": 0.605,
+                "ndcg_at_5": 0.5627,
+                "mean_latency_ms": 0.581
+            },
+            "details": [
+                {
+                    "query_id": 1,
+                    "recommended_ids": [
+                        22,
+                        23,
+                        68,
+                        75,
+                        77
+                    ],
+                    "relevant_ids": [
+                        22,
+                        75
+                    ],
+                    "precision": 0.4,
+                    "recall": 1.0,
+                    "ndcg": 0.8772153153380493,
+                    "latency_ms": 0.5793999880552292
+                },
+                {
+                    "query_id": 2,
+                    "recommended_ids": [
+                        1,
+                        2,
+                        3,
+                        4,
+                        5
+                    ],
+                    "relevant_ids": [
+                        7,
+                        19,
+                        80
+                    ],
+                    "precision": 0.0,
+                    "recall": 0.0,
+                    "ndcg": 0.0,
+                    "latency_ms": 0.9501000022282824
+                },
+                {
+                    "query_id": 3,
+                    "recommended_ids": [
+                        5,
+                        7,
+                        8,
+                        18,
+                        61
+                    ],
+                    "relevant_ids": [
+                        7
+                    ],
+                    "precision": 0.2,
+                    "recall": 1.0,
+                    "ndcg": 0.6309297535714575,
+                    "latency_ms": 0.727299993741326
+                },
+                {
+                    "query_id": 4,
+                    "recommended_ids": [
+                        50
+                    ],
+                    "relevant_ids": [
+                        50
+                    ],
+                    "precision": 0.2,
+                    "recall": 1.0,
+                    "ndcg": 1.0,
+                    "latency_ms": 0.5787000118289143
+                },
+                {
+                    "query_id": 5,
+                    "recommended_ids": [
+                        5,
+                        6,
+                        8,
+                        14,
+                        21
+                    ],
+                    "relevant_ids": [
+                        19
+                    ],
+                    "precision": 0.0,
+                    "recall": 0.0,
+                    "ndcg": 0.0,
+                    "latency_ms": 0.6582000060006976
+                },
+                {
+                    "query_id": 6,
+                    "recommended_ids": [
+                        25,
+                        27,
+                        37,
+                        39,
+                        73
+                    ],
+                    "relevant_ids": [
+                        25,
+                        73
+                    ],
+                    "precision": 0.4,
+                    "recall": 1.0,
+                    "ndcg": 0.8503449055347546,
+                    "latency_ms": 0.6157000025268644
+                },
+                {
+                    "query_id": 7,
+                    "recommended_ids": [
+                        1,
+                        2,
+                        3,
+                        4,
+                        5
+                    ],
+                    "relevant_ids": [
+                        9,
+                        12,
+                        69
+                    ],
+                    "precision": 0.0,
+                    "recall": 0.0,
+                    "ndcg": 0.0,
+                    "latency_ms": 0.5725999944843352
+                },
+                {
+                    "query_id": 8,
+                    "recommended_ids": [
+                        3,
+                        5,
+                        6,
+                        7,
+                        8
+                    ],
+                    "relevant_ids": [
+                        3,
+                        17
+                    ],
+                    "precision": 0.2,
+                    "recall": 0.5,
+                    "ndcg": 0.6131471927654584,
+                    "latency_ms": 0.5477999948197976
+                },
+                {
+                    "query_id": 9,
+                    "recommended_ids": [
+                        1,
+                        2,
+                        3,
+                        4,
+                        5
+                    ],
+                    "relevant_ids": [
+                        5,
+                        16,
+                        19
+                    ],
+                    "precision": 0.2,
+                    "recall": 0.3333333333333333,
+                    "ndcg": 0.18154179253735267,
+                    "latency_ms": 0.5650999955832958
+                },
+                {
+                    "query_id": 10,
+                    "recommended_ids": [
+                        5,
+                        6,
+                        7,
+                        8,
+                        14
+                    ],
+                    "relevant_ids": [
+                        91
+                    ],
+                    "precision": 0.0,
+                    "recall": 0.0,
+                    "ndcg": 0.0,
+                    "latency_ms": 0.5193999968469143
+                },
+                {
+                    "query_id": 11,
+                    "recommended_ids": [
+                        3,
+                        5,
+                        7,
+                        8,
+                        11
+                    ],
+                    "relevant_ids": [
+                        11
+                    ],
+                    "precision": 0.2,
+                    "recall": 1.0,
+                    "ndcg": 0.38685280723454163,
+                    "latency_ms": 0.5802999949082732
+                },
+                {
+                    "query_id": 12,
+                    "recommended_ids": [
+                        5,
+                        6,
+                        7,
+                        8,
+                        14
+                    ],
+                    "relevant_ids": [
+                        44,
+                        66
+                    ],
+                    "precision": 0.0,
+                    "recall": 0.0,
+                    "ndcg": 0.0,
+                    "latency_ms": 0.5873999907635152
+                },
+                {
+                    "query_id": 13,
+                    "recommended_ids": [
+                        1,
+                        2,
+                        3,
+                        5,
+                        6
+                    ],
+                    "relevant_ids": [
+                        11,
+                        69
+                    ],
+                    "precision": 0.0,
+                    "recall": 0.0,
+                    "ndcg": 0.0,
+                    "latency_ms": 0.5677000008290634
+                },
+                {
+                    "query_id": 14,
+                    "recommended_ids": [
+                        21,
+                        58
+                    ],
+                    "relevant_ids": [
+                        21,
+                        58
+                    ],
+                    "precision": 0.4,
+                    "recall": 1.0,
+                    "ndcg": 1.0,
+                    "latency_ms": 0.5455999926198274
+                },
+                {
+                    "query_id": 15,
+                    "recommended_ids": [
+                        1,
+                        2,
+                        3,
+                        4,
+                        5
+                    ],
+                    "relevant_ids": [
+                        4,
+                        54,
+                        55
+                    ],
+                    "precision": 0.2,
+                    "recall": 0.3333333333333333,
+                    "ndcg": 0.20210734650054757,
+                    "latency_ms": 0.5737000028602779
+                },
+                {
+                    "query_id": 16,
+                    "recommended_ids": [
+                        51,
+                        87,
+                        95
+                    ],
+                    "relevant_ids": [
+                        51,
+                        95
+                    ],
+                    "precision": 0.4,
+                    "recall": 1.0,
+                    "ndcg": 0.9197207891481876,
+                    "latency_ms": 0.5530999915208668
+                },
+                {
+                    "query_id": 17,
+                    "recommended_ids": [
+                        63,
+                        82
+                    ],
+                    "relevant_ids": [
+                        63,
+                        82
+                    ],
+                    "precision": 0.4,
+                    "recall": 1.0,
+                    "ndcg": 1.0,
+                    "latency_ms": 0.5643000040436164
+                },
+                {
+                    "query_id": 18,
+                    "recommended_ids": [
+                        68,
+                        75,
+                        77
+                    ],
+                    "relevant_ids": [
+                        68,
+                        75,
+                        77
+                    ],
+                    "precision": 0.6,
+                    "recall": 1.0,
+                    "ndcg": 1.0,
+                    "latency_ms": 0.5786999972769991
+                },
+                {
+                    "query_id": 19,
+                    "recommended_ids": [
+                        51,
+                        87
+                    ],
+                    "relevant_ids": [
+                        51,
+                        87
+                    ],
+                    "precision": 0.4,
+                    "recall": 1.0,
+                    "ndcg": 1.0,
+                    "latency_ms": 0.5526000022655353
+                },
+                {
+                    "query_id": 20,
+                    "recommended_ids": [
+                        51,
+                        63,
+                        68,
+                        72,
+                        74
+                    ],
+                    "relevant_ids": [
+                        63,
+                        72,
+                        82,
+                        93
+                    ],
+                    "precision": 0.4,
+                    "recall": 0.5,
+                    "ndcg": 0.4144299250118475,
+                    "latency_ms": 0.5425999988801777
+                },
+                {
+                    "query_id": 21,
+                    "recommended_ids": [
+                        5,
+                        8,
+                        61,
+                        74
+                    ],
+                    "relevant_ids": [
+                        5,
+                        8,
+                        61,
+                        74
+                    ],
+                    "precision": 0.8,
+                    "recall": 1.0,
+                    "ndcg": 1.0,
+                    "latency_ms": 0.5352000007405877
+                },
+                {
+                    "query_id": 22,
+                    "recommended_ids": [
+                        20,
+                        21,
+                        47,
+                        58,
+                        59
+                    ],
+                    "relevant_ids": [
+                        20,
+                        21,
+                        47,
+                        58,
+                        59
+                    ],
+                    "precision": 1.0,
+                    "recall": 1.0,
+                    "ndcg": 1.0,
+                    "latency_ms": 0.5437000072561204
+                },
+                {
+                    "query_id": 23,
+                    "recommended_ids": [
+                        5,
+                        6,
+                        44,
+                        58,
+                        85
+                    ],
+                    "relevant_ids": [
+                        5,
+                        6,
+                        58,
+                        85,
+                        99
+                    ],
+                    "precision": 0.8,
+                    "recall": 0.8,
+                    "ndcg": 0.830419897363192,
+                    "latency_ms": 0.5587000050581992
+                },
+                {
+                    "query_id": 24,
+                    "recommended_ids": [
+                        98,
+                        101
+                    ],
+                    "relevant_ids": [
+                        98,
+                        101
+                    ],
+                    "precision": 0.4,
+                    "recall": 1.0,
+                    "ndcg": 1.0,
+                    "latency_ms": 0.5291999987093732
+                },
+                {
+                    "query_id": 25,
+                    "recommended_ids": [
+                        4,
+                        52,
+                        62,
+                        85
+                    ],
+                    "relevant_ids": [
+                        4,
+                        52,
+                        62,
+                        85
+                    ],
+                    "precision": 0.8,
+                    "recall": 1.0,
+                    "ndcg": 1.0,
+                    "latency_ms": 0.5335000023478642
+                },
+                {
+                    "query_id": 26,
+                    "recommended_ids": [
+                        1,
+                        2,
+                        3,
+                        4,
+                        5
+                    ],
+                    "relevant_ids": [
+                        25,
+                        27,
+                        28,
+                        30,
+                        36,
+                        73
+                    ],
+                    "precision": 0.0,
+                    "recall": 0.0,
+                    "ndcg": 0.0,
+                    "latency_ms": 0.5203000036999583
+                },
+                {
+                    "query_id": 27,
+                    "recommended_ids": [
+                        1,
+                        2,
+                        3,
+                        4,
+                        5
+                    ],
+                    "relevant_ids": [
+                        32
+                    ],
+                    "precision": 0.0,
+                    "recall": 0.0,
+                    "ndcg": 0.0,
+                    "latency_ms": 0.5429000011645257
+                },
+                {
+                    "query_id": 28,
+                    "recommended_ids": [
+                        5,
+                        6,
+                        8,
+                        14,
+                        21
+                    ],
+                    "relevant_ids": [
+                        5,
+                        57,
+                        100
+                    ],
+                    "precision": 0.2,
+                    "recall": 0.3333333333333333,
+                    "ndcg": 0.46927872602275644,
+                    "latency_ms": 0.5363000091165304
+                },
+                {
+                    "query_id": 29,
+                    "recommended_ids": [
+                        3,
+                        5,
+                        7,
+                        8,
+                        11
+                    ],
+                    "relevant_ids": [
+                        3,
+                        5,
+                        8,
+                        18,
+                        61
+                    ],
+                    "precision": 0.6,
+                    "recall": 0.6,
+                    "ndcg": 0.6992148198508501,
+                    "latency_ms": 0.6505000055767596
+                },
+                {
+                    "query_id": 30,
+                    "recommended_ids": [
+                        28,
+                        38,
+                        79,
+                        71,
+                        81
+                    ],
+                    "relevant_ids": [
+                        28,
+                        38,
+                        71,
+                        83
+                    ],
+                    "precision": 0.6,
+                    "recall": 0.75,
+                    "ndcg": 0.8048099750039491,
+                    "latency_ms": 0.528200005646795
+                }
+            ]
+        },
+        "intelligent": {
+            "summary": {
+                "precision_at_5": 0.4933,
+                "recall_at_5": 0.9422,
+                "ndcg_at_5": 0.9429,
+                "mean_latency_ms": 1.193
+            },
+            "details": [
+                {
+                    "query_id": 1,
+                    "recommended_ids": [
+                        22,
+                        75,
+                        23,
+                        68,
+                        77
+                    ],
+                    "relevant_ids": [
+                        22,
+                        75
+                    ],
+                    "precision": 0.4,
+                    "recall": 1.0,
+                    "ndcg": 1.0,
+                    "latency_ms": 0.6151999987196177
+                },
+                {
+                    "query_id": 2,
+                    "recommended_ids": [
+                        7,
+                        19,
+                        80,
+                        22,
+                        50
+                    ],
+                    "relevant_ids": [
+                        7,
+                        19,
+                        80
+                    ],
+                    "precision": 0.6,
+                    "recall": 1.0,
+                    "ndcg": 1.0,
+                    "latency_ms": 7.547999994130805
+                },
+                {
+                    "query_id": 3,
+                    "recommended_ids": [
+                        7,
+                        5,
+                        8,
+                        18,
+                        61
+                    ],
+                    "relevant_ids": [
+                        7
+                    ],
+                    "precision": 0.2,
+                    "recall": 1.0,
+                    "ndcg": 1.0,
+                    "latency_ms": 0.9669999999459833
+                },
+                {
+                    "query_id": 4,
+                    "recommended_ids": [
+                        50
+                    ],
+                    "relevant_ids": [
+                        50
+                    ],
+                    "precision": 0.2,
+                    "recall": 1.0,
+                    "ndcg": 1.0,
+                    "latency_ms": 0.8194000110961497
+                },
+                {
+                    "query_id": 5,
+                    "recommended_ids": [
+                        19,
+                        6,
+                        8,
+                        14,
+                        21
+                    ],
+                    "relevant_ids": [
+                        19
+                    ],
+                    "precision": 0.2,
+                    "recall": 1.0,
+                    "ndcg": 1.0,
+                    "latency_ms": 0.8957999962149188
+                },
+                {
+                    "query_id": 6,
+                    "recommended_ids": [
+                        25,
+                        73,
+                        27,
+                        37,
+                        39
+                    ],
+                    "relevant_ids": [
+                        25,
+                        73
+                    ],
+                    "precision": 0.4,
+                    "recall": 1.0,
+                    "ndcg": 1.0,
+                    "latency_ms": 0.8218000002671033
+                },
+                {
+                    "query_id": 7,
+                    "recommended_ids": [
+                        9,
+                        1,
+                        2,
+                        3,
+                        4
+                    ],
+                    "relevant_ids": [
+                        9,
+                        12,
+                        69
+                    ],
+                    "precision": 0.2,
+                    "recall": 0.3333333333333333,
+                    "ndcg": 0.46927872602275644,
+                    "latency_ms": 1.112099998863414
+                },
+                {
+                    "query_id": 8,
+                    "recommended_ids": [
+                        3,
+                        17,
+                        30,
+                        73,
+                        83
+                    ],
+                    "relevant_ids": [
+                        3,
+                        17
+                    ],
+                    "precision": 0.4,
+                    "recall": 1.0,
+                    "ndcg": 1.0,
+                    "latency_ms": 0.9615999879315495
+                },
+                {
+                    "query_id": 9,
+                    "recommended_ids": [
+                        16,
+                        19,
+                        5,
+                        100,
+                        1
+                    ],
+                    "relevant_ids": [
+                        5,
+                        16,
+                        19
+                    ],
+                    "precision": 0.6,
+                    "recall": 1.0,
+                    "ndcg": 1.0,
+                    "latency_ms": 1.1064999998779967
+                },
+                {
+                    "query_id": 10,
+                    "recommended_ids": [
+                        73,
+                        83,
+                        91,
+                        6,
+                        7
+                    ],
+                    "relevant_ids": [
+                        91
+                    ],
+                    "precision": 0.2,
+                    "recall": 1.0,
+                    "ndcg": 0.5,
+                    "latency_ms": 0.8681000035721809
+                },
+                {
+                    "query_id": 11,
+                    "recommended_ids": [
+                        11,
+                        3,
+                        7,
+                        8,
+                        15
+                    ],
+                    "relevant_ids": [
+                        11
+                    ],
+                    "precision": 0.2,
+                    "recall": 1.0,
+                    "ndcg": 1.0,
+                    "latency_ms": 0.7732000085525215
+                },
+                {
+                    "query_id": 12,
+                    "recommended_ids": [
+                        44,
+                        66,
+                        5,
+                        6,
+                        7
+                    ],
+                    "relevant_ids": [
+                        44,
+                        66
+                    ],
+                    "precision": 0.4,
+                    "recall": 1.0,
+                    "ndcg": 1.0,
+                    "latency_ms": 0.7866999949328601
+                },
+                {
+                    "query_id": 13,
+                    "recommended_ids": [
+                        11,
+                        69,
+                        91,
+                        1,
+                        2
+                    ],
+                    "relevant_ids": [
+                        11,
+                        69
+                    ],
+                    "precision": 0.4,
+                    "recall": 1.0,
+                    "ndcg": 1.0,
+                    "latency_ms": 0.8926000009523705
+                },
+                {
+                    "query_id": 14,
+                    "recommended_ids": [
+                        21,
+                        58
+                    ],
+                    "relevant_ids": [
+                        21,
+                        58
+                    ],
+                    "precision": 0.4,
+                    "recall": 1.0,
+                    "ndcg": 1.0,
+                    "latency_ms": 0.9929999941959977
+                },
+                {
+                    "query_id": 15,
+                    "recommended_ids": [
+                        4,
+                        54,
+                        55,
+                        18,
+                        19
+                    ],
+                    "relevant_ids": [
+                        4,
+                        54,
+                        55
+                    ],
+                    "precision": 0.6,
+                    "recall": 1.0,
+                    "ndcg": 1.0,
+                    "latency_ms": 1.425599999492988
+                },
+                {
+                    "query_id": 16,
+                    "recommended_ids": [
+                        51,
+                        95,
+                        87
+                    ],
+                    "relevant_ids": [
+                        51,
+                        95
+                    ],
+                    "precision": 0.4,
+                    "recall": 1.0,
+                    "ndcg": 1.0,
+                    "latency_ms": 1.3146999990567565
+                },
+                {
+                    "query_id": 17,
+                    "recommended_ids": [
+                        63,
+                        82
+                    ],
+                    "relevant_ids": [
+                        63,
+                        82
+                    ],
+                    "precision": 0.4,
+                    "recall": 1.0,
+                    "ndcg": 1.0,
+                    "latency_ms": 0.8547000034013763
+                },
+                {
+                    "query_id": 18,
+                    "recommended_ids": [
+                        68,
+                        75,
+                        77
+                    ],
+                    "relevant_ids": [
+                        68,
+                        75,
+                        77
+                    ],
+                    "precision": 0.6,
+                    "recall": 1.0,
+                    "ndcg": 1.0,
+                    "latency_ms": 0.7653999928152189
+                },
+                {
+                    "query_id": 19,
+                    "recommended_ids": [
+                        51,
+                        87
+                    ],
+                    "relevant_ids": [
+                        51,
+                        87
+                    ],
+                    "precision": 0.4,
+                    "recall": 1.0,
+                    "ndcg": 1.0,
+                    "latency_ms": 0.7610000029671937
+                },
+                {
+                    "query_id": 20,
+                    "recommended_ids": [
+                        63,
+                        72,
+                        82,
+                        93,
+                        51
+                    ],
+                    "relevant_ids": [
+                        63,
+                        72,
+                        82,
+                        93
+                    ],
+                    "precision": 0.8,
+                    "recall": 1.0,
+                    "ndcg": 1.0,
+                    "latency_ms": 0.7777999999234453
+                },
+                {
+                    "query_id": 21,
+                    "recommended_ids": [
+                        5,
+                        8,
+                        61,
+                        74
+                    ],
+                    "relevant_ids": [
+                        5,
+                        8,
+                        61,
+                        74
+                    ],
+                    "precision": 0.8,
+                    "recall": 1.0,
+                    "ndcg": 1.0,
+                    "latency_ms": 0.7599999953527004
+                },
+                {
+                    "query_id": 22,
+                    "recommended_ids": [
+                        20,
+                        21,
+                        47,
+                        58,
+                        59
+                    ],
+                    "relevant_ids": [
+                        20,
+                        21,
+                        47,
+                        58,
+                        59
+                    ],
+                    "precision": 1.0,
+                    "recall": 1.0,
+                    "ndcg": 1.0,
+                    "latency_ms": 0.7509999995818362
+                },
+                {
+                    "query_id": 23,
+                    "recommended_ids": [
+                        6,
+                        58,
+                        85,
+                        99,
+                        5
+                    ],
+                    "relevant_ids": [
+                        5,
+                        6,
+                        58,
+                        85,
+                        99
+                    ],
+                    "precision": 1.0,
+                    "recall": 1.0,
+                    "ndcg": 1.0,
+                    "latency_ms": 0.8757000032346696
+                },
+                {
+                    "query_id": 24,
+                    "recommended_ids": [
+                        98,
+                        101
+                    ],
+                    "relevant_ids": [
+                        98,
+                        101
+                    ],
+                    "precision": 0.4,
+                    "recall": 1.0,
+                    "ndcg": 1.0,
+                    "latency_ms": 0.9648999985074624
+                },
+                {
+                    "query_id": 25,
+                    "recommended_ids": [
+                        4,
+                        52,
+                        62,
+                        85
+                    ],
+                    "relevant_ids": [
+                        4,
+                        52,
+                        62,
+                        85
+                    ],
+                    "precision": 0.8,
+                    "recall": 1.0,
+                    "ndcg": 1.0,
+                    "latency_ms": 0.948499990045093
+                },
+                {
+                    "query_id": 26,
+                    "recommended_ids": [
+                        25,
+                        28,
+                        30,
+                        73,
+                        3
+                    ],
+                    "relevant_ids": [
+                        25,
+                        27,
+                        28,
+                        30,
+                        36,
+                        73
+                    ],
+                    "precision": 0.8,
+                    "recall": 0.6666666666666666,
+                    "ndcg": 0.8687949224876582,
+                    "latency_ms": 1.7173999949591234
+                },
+                {
+                    "query_id": 27,
+                    "recommended_ids": [
+                        32,
+                        20,
+                        25,
+                        26,
+                        27
+                    ],
+                    "relevant_ids": [
+                        32
+                    ],
+                    "precision": 0.2,
+                    "recall": 1.0,
+                    "ndcg": 1.0,
+                    "latency_ms": 1.5368000022135675
+                },
+                {
+                    "query_id": 28,
+                    "recommended_ids": [
+                        100,
+                        5,
+                        19,
+                        6,
+                        51
+                    ],
+                    "relevant_ids": [
+                        5,
+                        57,
+                        100
+                    ],
+                    "precision": 0.4,
+                    "recall": 0.6666666666666666,
+                    "ndcg": 0.7653606369886217,
+                    "latency_ms": 1.220699996338226
+                },
+                {
+                    "query_id": 29,
+                    "recommended_ids": [
+                        3,
+                        5,
+                        7,
+                        8,
+                        11
+                    ],
+                    "relevant_ids": [
+                        3,
+                        5,
+                        8,
+                        18,
+                        61
+                    ],
+                    "precision": 0.6,
+                    "recall": 0.6,
+                    "ndcg": 0.6992148198508501,
+                    "latency_ms": 0.967800006037578
+                },
+                {
+                    "query_id": 30,
+                    "recommended_ids": [
+                        28,
+                        83,
+                        38,
+                        79,
+                        71
+                    ],
+                    "relevant_ids": [
+                        28,
+                        38,
+                        71,
+                        83
+                    ],
+                    "precision": 0.8,
+                    "recall": 1.0,
+                    "ndcg": 0.9828920819566879,
+                    "latency_ms": 1.0002000053646043
+                }
+            ]
+        }
+    }
+}

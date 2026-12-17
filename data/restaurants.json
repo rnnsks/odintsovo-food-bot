@@ -1,0 +1,2122 @@
+[
+  {
+    "id": 1,
+    "name": "La Griglia",
+    "address": "Неделина, 6Б",
+    "types": [
+      "ресторан",
+      "бар"
+    ],
+    "cuisines": [
+      "итальянская",
+      "европейская"
+    ],
+    "price_min": 1000,
+    "price_max": 2500,
+    "price_type": "average_check",
+    "price_qualifier": "range",
+    "price_raw": "средний чек 1000–2500 ₽",
+    "rating": 5.0,
+    "description": "живая и барная атмосфера: завтраки, вино, пицца, стейки.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 1
+  },
+  {
+    "id": 2,
+    "name": "BaoBar",
+    "address": null,
+    "types": [
+      "ресторан",
+      "бар"
+    ],
+    "cuisines": [
+      "мясная (стейки)",
+      "американская"
+    ],
+    "price_min": 2000,
+    "price_max": 3800,
+    "price_type": "unspecified",
+    "price_qualifier": "range",
+    "price_raw": "2000–3800 ₽",
+    "rating": 5.0,
+    "description": "статусная, большой выбор стейков.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 2
+  },
+  {
+    "id": 3,
+    "name": "Амарант",
+    "address": null,
+    "types": [
+      "ресторан"
+    ],
+    "cuisines": [
+      "грузинская",
+      "мясная",
+      "шашлык"
+    ],
+    "price_min": 1200,
+    "price_max": 2100,
+    "price_type": "unspecified",
+    "price_qualifier": "range",
+    "price_raw": "1200–2100 ₽",
+    "rating": 5.0,
+    "description": "уютная, с кавказским характером.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 3
+  },
+  {
+    "id": 4,
+    "name": "Загородный очаг",
+    "address": null,
+    "types": [
+      "ресторан",
+      "банкетный зал"
+    ],
+    "cuisines": [
+      "русская",
+      "европейская"
+    ],
+    "price_min": 2500,
+    "price_max": null,
+    "price_type": "unspecified",
+    "price_qualifier": "from",
+    "price_raw": "от 2500 ₽",
+    "rating": 5.0,
+    "description": "праздничная: несколько залов, караоке-зал, отель.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 4
+  },
+  {
+    "id": 5,
+    "name": "Добрые Времена",
+    "address": null,
+    "types": [
+      "ресторан-кафе"
+    ],
+    "cuisines": [
+      "грузинская",
+      "европейская"
+    ],
+    "price_min": 700,
+    "price_max": 1400,
+    "price_type": "unspecified",
+    "price_qualifier": "range",
+    "price_raw": "700–1400 ₽",
+    "rating": 5.0,
+    "description": "спокойная, домашняя.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 5
+  },
+  {
+    "id": 6,
+    "name": "Мидийное Место",
+    "address": null,
+    "types": [
+      "ресторан",
+      "кафе",
+      "бар"
+    ],
+    "cuisines": [
+      "морепродукты",
+      "европейская"
+    ],
+    "price_min": 700,
+    "price_max": 1000,
+    "price_type": "unspecified",
+    "price_qualifier": "range",
+    "price_raw": "700–1000 ₽",
+    "rating": 5.0,
+    "description": "неформальная, морская тематика.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 6
+  },
+  {
+    "id": 7,
+    "name": "Время есть (Яскино)",
+    "address": null,
+    "types": [
+      "ресторан",
+      "кафе"
+    ],
+    "cuisines": [
+      "смешанная",
+      "грузинская"
+    ],
+    "price_min": 1000,
+    "price_max": 2000,
+    "price_type": "unspecified",
+    "price_qualifier": "range",
+    "price_raw": "1000–2000 ₽",
+    "rating": 5.0,
+    "description": "семейная, подходит под любой повод.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 7
+  },
+  {
+    "id": 8,
+    "name": "Хачапури Марико",
+    "address": null,
+    "types": [
+      "ресторан"
+    ],
+    "cuisines": [
+      "грузинская"
+    ],
+    "price_min": 1450,
+    "price_max": 1500,
+    "price_type": "unspecified",
+    "price_qualifier": "range",
+    "price_raw": "1450–1500 ₽",
+    "rating": 5.0,
+    "description": "тёплая, хачапури и домашний дух.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 8
+  },
+  {
+    "id": 9,
+    "name": "Терацца Колессео",
+    "address": null,
+    "types": [
+      "ресторан",
+      "пиццерия"
+    ],
+    "cuisines": [
+      "итальянская"
+    ],
+    "price_min": null,
+    "price_max": null,
+    "price_type": null,
+    "price_qualifier": null,
+    "price_raw": "чек не указан",
+    "rating": 5.0,
+    "description": "расслабленная, летняя терраса.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 9
+  },
+  {
+    "id": 10,
+    "name": "Casa Bella",
+    "address": null,
+    "types": [
+      "ресторан",
+      "кафе"
+    ],
+    "cuisines": [
+      "итальянская",
+      "авторская"
+    ],
+    "price_min": 2500,
+    "price_max": 3000,
+    "price_type": "unspecified",
+    "price_qualifier": "range",
+    "price_raw": "2500–3000 ₽",
+    "rating": 5.0,
+    "description": "душевная и гостеприимная, «дом с хозяевами».",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 10
+  },
+  {
+    "id": 11,
+    "name": "Однажды в Грузии",
+    "address": null,
+    "types": [
+      "ресторан",
+      "караоке"
+    ],
+    "cuisines": [
+      "грузинская"
+    ],
+    "price_min": 2000,
+    "price_max": 4000,
+    "price_type": "unspecified",
+    "price_qualifier": "range",
+    "price_raw": "2000–4000 ₽",
+    "rating": 5.0,
+    "description": "живая музыка, танцы, грузинские вина — очень душевная.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 11
+  },
+  {
+    "id": 12,
+    "name": "Сербия",
+    "address": null,
+    "types": [
+      "ресторан",
+      "бар",
+      "ночной клуб"
+    ],
+    "cuisines": [
+      "европейская"
+    ],
+    "price_min": 1800,
+    "price_max": null,
+    "price_type": "unspecified",
+    "price_qualifier": "from",
+    "price_raw": "от 1800 ₽",
+    "rating": 5.0,
+    "description": "статусная, летняя веранда и вечерняя движуха.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 12
+  },
+  {
+    "id": 13,
+    "name": "Бистро де люкс",
+    "address": null,
+    "types": [
+      "кафе",
+      "ресторан"
+    ],
+    "cuisines": [
+      "смешанная"
+    ],
+    "price_min": 700,
+    "price_max": null,
+    "price_type": "unspecified",
+    "price_qualifier": "from",
+    "price_raw": "от 700 ₽",
+    "rating": 5.0,
+    "description": "живая бистро-атмосфера на Можайском шоссе.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 13
+  },
+  {
+    "id": 14,
+    "name": "Чайхана От Души",
+    "address": null,
+    "types": [
+      "ресторан"
+    ],
+    "cuisines": [
+      "восточная"
+    ],
+    "price_min": 600,
+    "price_max": 800,
+    "price_type": "unspecified",
+    "price_qualifier": "range",
+    "price_raw": "600–800 ₽",
+    "rating": 5.0,
+    "description": "восточное гостеприимство, работает круглосуточно.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 14
+  },
+  {
+    "id": 15,
+    "name": "Софико",
+    "address": null,
+    "types": [
+      "ресторан"
+    ],
+    "cuisines": [
+      "грузинская"
+    ],
+    "price_min": null,
+    "price_max": null,
+    "price_type": null,
+    "price_qualifier": null,
+    "price_raw": "чек не указан",
+    "rating": 5.0,
+    "description": "грузинский акцент на Сколковской.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 15
+  },
+  {
+    "id": 16,
+    "name": "Зеугма",
+    "address": null,
+    "types": [
+      "ресторан"
+    ],
+    "cuisines": [
+      "смешанная"
+    ],
+    "price_min": null,
+    "price_max": null,
+    "price_type": null,
+    "price_qualifier": null,
+    "price_raw": "чек не указан",
+    "rating": 5.0,
+    "description": "спокойная, на Молодёжной улице.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 16
+  },
+  {
+    "id": 17,
+    "name": "Костёр",
+    "address": null,
+    "types": [
+      "ресторан"
+    ],
+    "cuisines": [
+      "гриль",
+      "смешанная"
+    ],
+    "price_min": 1500,
+    "price_max": 1500,
+    "price_type": "unspecified",
+    "price_qualifier": "single",
+    "price_raw": "1500 ₽",
+    "rating": 4.9,
+    "description": "каминная и уютная, рядом с «Руки Вверх!».",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 17
+  },
+  {
+    "id": 18,
+    "name": "Два Грузина",
+    "address": null,
+    "types": [
+      "ресторан",
+      "банкетный зал"
+    ],
+    "cuisines": [
+      "грузинская"
+    ],
+    "price_min": 1000,
+    "price_max": 2000,
+    "price_type": "unspecified",
+    "price_qualifier": "range",
+    "price_raw": "1000–2000 ₽",
+    "rating": 4.9,
+    "description": "тёплая грузинская.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 18
+  },
+  {
+    "id": 19,
+    "name": "Встреча",
+    "address": null,
+    "types": [
+      "ресторан",
+      "банкетный зал"
+    ],
+    "cuisines": [
+      "смешанная"
+    ],
+    "price_min": 1000,
+    "price_max": 1500,
+    "price_type": "unspecified",
+    "price_qualifier": "range",
+    "price_raw": "1000–1500 ₽",
+    "rating": 4.9,
+    "description": "спокойная семейная на Можайском шоссе.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 19
+  },
+  {
+    "id": 20,
+    "name": "Up Sushi",
+    "address": "Северная, 9",
+    "types": [
+      "суши-бар",
+      "пиццерия"
+    ],
+    "cuisines": [
+      "японская",
+      "итальянская"
+    ],
+    "price_min": null,
+    "price_max": null,
+    "price_type": null,
+    "price_qualifier": null,
+    "price_raw": "чек не указан",
+    "rating": 5.0,
+    "description": "тихая, формат доставки и навынос.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 20
+  },
+  {
+    "id": 21,
+    "name": "Тануки",
+    "address": null,
+    "types": [
+      "ресторан",
+      "суши-бар"
+    ],
+    "cuisines": [
+      "японская",
+      "паназиатская"
+    ],
+    "price_min": 1000,
+    "price_max": 1500,
+    "price_type": "unspecified",
+    "price_qualifier": "range",
+    "price_raw": "1000–1500 ₽",
+    "rating": 5.0,
+    "description": "стильная сетевая, паназиатский лоск.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 21
+  },
+  {
+    "id": 22,
+    "name": "Pizza Heart",
+    "address": null,
+    "types": [
+      "пиццерия"
+    ],
+    "cuisines": [
+      "итальянская"
+    ],
+    "price_min": 790,
+    "price_max": 890,
+    "price_type": "unspecified",
+    "price_qualifier": "range",
+    "price_raw": "790–890 ₽",
+    "rating": 5.0,
+    "description": "неформальная, семейная.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 22
+  },
+  {
+    "id": 23,
+    "name": "На Тонком",
+    "address": null,
+    "types": [
+      "пиццерия"
+    ],
+    "cuisines": [
+      "итальянская"
+    ],
+    "price_min": 600,
+    "price_max": 1000,
+    "price_type": "unspecified",
+    "price_qualifier": "range",
+    "price_raw": "600–1000 ₽",
+    "rating": 5.0,
+    "description": "скромная, с акцентом на быструю доставку.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 23
+  },
+  {
+    "id": 24,
+    "name": "DiMARIO",
+    "address": null,
+    "types": [
+      "пиццерия",
+      "кафе"
+    ],
+    "cuisines": [
+      "итальянская"
+    ],
+    "price_min": null,
+    "price_max": null,
+    "price_type": null,
+    "price_qualifier": null,
+    "price_raw": "чек не указан",
+    "rating": 5.0,
+    "description": "простая и дружелюбная.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 24
+  },
+  {
+    "id": 25,
+    "name": "Cake.Time",
+    "address": null,
+    "types": [
+      "кофейня",
+      "кондитерская"
+    ],
+    "cuisines": [
+      "десерты",
+      "кофе"
+    ],
+    "price_min": 150,
+    "price_max": 230,
+    "price_type": "cappuccino",
+    "price_qualifier": "range",
+    "price_raw": "капучино 150–230 ₽",
+    "rating": 5.0,
+    "description": "уютная, для кофе с десертом.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 25
+  },
+  {
+    "id": 26,
+    "name": "Здрасте",
+    "address": null,
+    "types": [
+      "кофейня",
+      "кафе"
+    ],
+    "cuisines": [
+      "кофе",
+      "завтраки"
+    ],
+    "price_min": 310,
+    "price_max": 430,
+    "price_type": "cappuccino",
+    "price_qualifier": "range",
+    "price_raw": "капучино 310–430 ₽",
+    "rating": 5.0,
+    "description": "небольшая городская кофейня.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 26
+  },
+  {
+    "id": 27,
+    "name": "8am Coffee Club",
+    "address": null,
+    "types": [
+      "кофейня",
+      "кондитерская"
+    ],
+    "cuisines": [
+      "кофе",
+      "десерты"
+    ],
+    "price_min": 310,
+    "price_max": 450,
+    "price_type": "cappuccino",
+    "price_qualifier": "range",
+    "price_raw": "капучино 310–450 ₽",
+    "rating": 5.0,
+    "description": "по-домашнему, можно с собакой.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 27
+  },
+  {
+    "id": 28,
+    "name": "Кофелавка",
+    "address": null,
+    "types": [
+      "кофейня",
+      "пекарня"
+    ],
+    "cuisines": [
+      "кофе",
+      "выпечка"
+    ],
+    "price_min": 250,
+    "price_max": 290,
+    "price_type": "cappuccino",
+    "price_qualifier": "range",
+    "price_raw": "капучино 250–290 ₽",
+    "rating": 5.0,
+    "description": "уютная, свежая выпечка.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 28
+  },
+  {
+    "id": 29,
+    "name": "Будильник",
+    "address": "Можайское шоссе, 122",
+    "types": [
+      "кофейня",
+      "кафе"
+    ],
+    "cuisines": [
+      "кофе",
+      "кофе с собой"
+    ],
+    "price_min": 210,
+    "price_max": null,
+    "price_type": "cappuccino",
+    "price_qualifier": "from",
+    "price_raw": "капучино от 210 ₽",
+    "rating": 5.0,
+    "description": "утренняя и бодрая, открывается с 6 утра, есть навынос и можно с собакой.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 29
+  },
+  {
+    "id": 30,
+    "name": "Золотой улей",
+    "address": null,
+    "types": [
+      "кондитерская",
+      "кофейня"
+    ],
+    "cuisines": [
+      "кондитерская"
+    ],
+    "price_min": 1000,
+    "price_max": 1500,
+    "price_type": "unspecified",
+    "price_qualifier": "range",
+    "price_raw": "1000–1500 ₽",
+    "rating": 5.0,
+    "description": "уютная, тёплый чай с тортом.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 30
+  },
+  {
+    "id": 31,
+    "name": "Malti Coffee",
+    "address": null,
+    "types": [
+      "кофейня"
+    ],
+    "cuisines": [
+      "кофе"
+    ],
+    "price_min": 200,
+    "price_max": 260,
+    "price_type": "cappuccino",
+    "price_qualifier": "range",
+    "price_raw": "капучино 200–260 ₽",
+    "rating": 5.0,
+    "description": "соседская и дружелюбная.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 31
+  },
+  {
+    "id": 32,
+    "name": "Уют",
+    "address": null,
+    "types": [
+      "кофейня"
+    ],
+    "cuisines": [
+      "кофе"
+    ],
+    "price_min": 230,
+    "price_max": 290,
+    "price_type": "cappuccino",
+    "price_qualifier": "range",
+    "price_raw": "капучино 230–290 ₽",
+    "rating": 5.0,
+    "description": "тихая городская кофейня, можно с собакой.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 32
+  },
+  {
+    "id": 33,
+    "name": "One Plus Coffee",
+    "address": null,
+    "types": [
+      "кофейня",
+      "кофе с собой"
+    ],
+    "cuisines": [
+      "кофе"
+    ],
+    "price_min": 170,
+    "price_max": null,
+    "price_type": "cappuccino",
+    "price_qualifier": "from",
+    "price_raw": "капучино от 170 ₽",
+    "rating": 5.0,
+    "description": "бодрая точка у вокзала, работает с 7 утра.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 33
+  },
+  {
+    "id": 34,
+    "name": "Балую Coffee",
+    "address": null,
+    "types": [
+      "кофейня",
+      "кофе с собой"
+    ],
+    "cuisines": [
+      "кофе"
+    ],
+    "price_min": 210,
+    "price_max": 270,
+    "price_type": "cappuccino",
+    "price_qualifier": "range",
+    "price_raw": "капучино 210–270 ₽",
+    "rating": 5.0,
+    "description": "маленькая и дружелюбная, можно с собакой.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 34
+  },
+  {
+    "id": 35,
+    "name": "G-Кофе",
+    "address": null,
+    "types": [
+      "кофейня",
+      "кофе с собой"
+    ],
+    "cuisines": [
+      "кофе"
+    ],
+    "price_min": 140,
+    "price_max": null,
+    "price_type": "cappuccino",
+    "price_qualifier": "from",
+    "price_raw": "капучино от 140 ₽",
+    "rating": 5.0,
+    "description": "бюджетная точка кофе с собой на Неделина.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 35
+  },
+  {
+    "id": 36,
+    "name": "Кофе&Пончик",
+    "address": null,
+    "types": [
+      "кофейня"
+    ],
+    "cuisines": [
+      "кофе",
+      "пончики"
+    ],
+    "price_min": 180,
+    "price_max": 290,
+    "price_type": "cappuccino",
+    "price_qualifier": "range",
+    "price_raw": "капучино 180–290 ₽",
+    "rating": 5.0,
+    "description": "тёплая и недорогая, можно с собакой.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 36
+  },
+  {
+    "id": 37,
+    "name": "Своя Кондитерская",
+    "address": null,
+    "types": [
+      "кондитерская",
+      "пекарня"
+    ],
+    "cuisines": [
+      "десерты",
+      "торты"
+    ],
+    "price_min": null,
+    "price_max": null,
+    "price_type": null,
+    "price_qualifier": null,
+    "price_raw": "чек не указан",
+    "rating": 5.0,
+    "description": "сладкая, торты на заказ и кофе с собой.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 37
+  },
+  {
+    "id": 38,
+    "name": "Машенькины пироги",
+    "address": null,
+    "types": [
+      "пекарня",
+      "кондитерская"
+    ],
+    "cuisines": [
+      "выпечка",
+      "пироги"
+    ],
+    "price_min": null,
+    "price_max": null,
+    "price_type": null,
+    "price_qualifier": null,
+    "price_raw": "чек не указан",
+    "rating": 5.0,
+    "description": "по-домашнему, большой выбор пирогов и ланчей.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 38
+  },
+  {
+    "id": 39,
+    "name": "Кондитерский дом Вавилов",
+    "address": null,
+    "types": [
+      "кондитерская"
+    ],
+    "cuisines": [
+      "торты",
+      "десерты"
+    ],
+    "price_min": null,
+    "price_max": null,
+    "price_type": null,
+    "price_qualifier": null,
+    "price_raw": "чек не указан",
+    "rating": 5.0,
+    "description": "ремесленная, торты на заказ уже больше 9 лет.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 39
+  },
+  {
+    "id": 40,
+    "name": "А где я?",
+    "address": null,
+    "types": [
+      "бар",
+      "ресторан"
+    ],
+    "cuisines": [
+      "смешанная",
+      "закуски"
+    ],
+    "price_min": null,
+    "price_max": null,
+    "price_type": null,
+    "price_qualifier": null,
+    "price_raw": "чек не указан",
+    "rating": 5.0,
+    "description": "весёлая, гуляют до утра.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 40
+  },
+  {
+    "id": 41,
+    "name": "Гастробар Б&Б",
+    "address": null,
+    "types": [
+      "гастробар"
+    ],
+    "cuisines": [
+      "бургеры",
+      "крафт"
+    ],
+    "price_min": null,
+    "price_max": null,
+    "price_type": null,
+    "price_qualifier": null,
+    "price_raw": "чек не указан",
+    "rating": 5.0,
+    "description": "крафтовая, мраморная говядина и пиво.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 41
+  },
+  {
+    "id": 42,
+    "name": "Подъезд",
+    "address": null,
+    "types": [
+      "бар",
+      "ресторан"
+    ],
+    "cuisines": [
+      "смешанная"
+    ],
+    "price_min": null,
+    "price_max": null,
+    "price_type": null,
+    "price_qualifier": null,
+    "price_raw": "чек не указан",
+    "rating": 5.0,
+    "description": "вечерняя, чисто барная, открывается в 16:00.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 42
+  },
+  {
+    "id": 43,
+    "name": "Виктория",
+    "address": null,
+    "types": [
+      "бар",
+      "кальян-бар"
+    ],
+    "cuisines": [
+      "закуски"
+    ],
+    "price_min": null,
+    "price_max": null,
+    "price_type": null,
+    "price_qualifier": null,
+    "price_raw": "чек не указан",
+    "rating": 5.0,
+    "description": "тусовочная: бильярд, кальян, работают до ночи.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 43
+  },
+  {
+    "id": 44,
+    "name": "Pub & Pub",
+    "address": null,
+    "types": [
+      "паб"
+    ],
+    "cuisines": [
+      "европейская",
+      "закуски"
+    ],
+    "price_min": 800,
+    "price_max": 1000,
+    "price_type": "unspecified",
+    "price_qualifier": "range",
+    "price_raw": "800–1000 ₽",
+    "rating": 5.0,
+    "description": "английский паб: спорт-трансляции, дартс, кикер.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 44
+  },
+  {
+    "id": 45,
+    "name": "The Шаурма",
+    "address": null,
+    "types": [
+      "фастфуд"
+    ],
+    "cuisines": [
+      "восточная"
+    ],
+    "price_min": null,
+    "price_max": null,
+    "price_type": null,
+    "price_qualifier": null,
+    "price_raw": "чек не указан",
+    "rating": 5.0,
+    "description": "по-простому, перекус на бегу.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 45
+  },
+  {
+    "id": 46,
+    "name": "Сценарио",
+    "address": null,
+    "types": [
+      "караоке-клуб",
+      "ресторан"
+    ],
+    "cuisines": [
+      "смешанная"
+    ],
+    "price_min": null,
+    "price_max": null,
+    "price_type": null,
+    "price_qualifier": null,
+    "price_raw": "чек не указан",
+    "rating": 5.0,
+    "description": "вечеринки с караоке до 5 утра.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 46
+  },
+  {
+    "id": 47,
+    "name": "Sushipizzawok.ru",
+    "address": null,
+    "types": [
+      "суши-бар",
+      "пиццерия"
+    ],
+    "cuisines": [
+      "японская",
+      "итальянская"
+    ],
+    "price_min": null,
+    "price_max": null,
+    "price_type": null,
+    "price_qualifier": null,
+    "price_raw": "чек не указан",
+    "rating": 5.0,
+    "description": "доставка: пицца и роллы до часу ночи.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 47
+  },
+  {
+    "id": 48,
+    "name": "Грильваген",
+    "address": null,
+    "types": [
+      "фастфуд"
+    ],
+    "cuisines": [
+      "гриль",
+      "европейская"
+    ],
+    "price_min": 300,
+    "price_max": 3000,
+    "price_type": "unspecified",
+    "price_qualifier": "range",
+    "price_raw": "300–3000 ₽",
+    "rating": 5.0,
+    "description": "уличная гриль-еда в Трёхгорке.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 48
+  },
+  {
+    "id": 49,
+    "name": "Бургерная. 141",
+    "address": null,
+    "types": [
+      "фастфуд"
+    ],
+    "cuisines": [
+      "американская"
+    ],
+    "price_min": 500,
+    "price_max": null,
+    "price_type": "unspecified",
+    "price_qualifier": "from",
+    "price_raw": "от 500 ₽",
+    "rating": 5.0,
+    "description": "живо и по-молодёжному.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 49
+  },
+  {
+    "id": 50,
+    "name": "Dad's Farm",
+    "address": null,
+    "types": [
+      "бургерная"
+    ],
+    "cuisines": [
+      "американская",
+      "мясная"
+    ],
+    "price_min": 350,
+    "price_max": 650,
+    "price_type": "unspecified",
+    "price_qualifier": "range",
+    "price_raw": "350–650 ₽",
+    "rating": 5.0,
+    "description": "семейная, бургеры из продуктов собственной фермы.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 50
+  },
+  {
+    "id": 51,
+    "name": "Перекус",
+    "address": null,
+    "types": [
+      "кафе",
+      "столовая"
+    ],
+    "cuisines": [
+      "домашняя"
+    ],
+    "price_min": null,
+    "price_max": 250,
+    "price_type": "unspecified",
+    "price_qualifier": "up_to",
+    "price_raw": "до 250 ₽",
+    "rating": 5.0,
+    "description": "бюджетная рабочая, комплексные обеды.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 51
+  },
+  {
+    "id": 52,
+    "name": "Домашняя кухня",
+    "address": null,
+    "types": [
+      "столовая",
+      "кафе"
+    ],
+    "cuisines": [
+      "домашняя",
+      "русская"
+    ],
+    "price_min": 380,
+    "price_max": null,
+    "price_type": "unspecified",
+    "price_qualifier": "from",
+    "price_raw": "от 380 ₽",
+    "rating": 5.0,
+    "description": "простая домашняя еда навынос.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 52
+  },
+  {
+    "id": 53,
+    "name": "Вкусный Уголок",
+    "address": null,
+    "types": [
+      "кафе",
+      "столовая"
+    ],
+    "cuisines": [
+      "домашняя"
+    ],
+    "price_min": 300,
+    "price_max": 1000,
+    "price_type": "unspecified",
+    "price_qualifier": "range",
+    "price_raw": "300–1000 ₽",
+    "rating": 5.0,
+    "description": "простая и приветливая на Баковской.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 53
+  },
+  {
+    "id": 54,
+    "name": "Патефон",
+    "address": null,
+    "types": [
+      "банкетный зал"
+    ],
+    "cuisines": [
+      "торжества"
+    ],
+    "price_min": null,
+    "price_max": null,
+    "price_type": null,
+    "price_qualifier": null,
+    "price_raw": "чек не указан",
+    "rating": 5.0,
+    "description": "праздничная, залы для мероприятий.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 54
+  },
+  {
+    "id": 55,
+    "name": "Теплица Парк",
+    "address": null,
+    "types": [
+      "банкетный зал"
+    ],
+    "cuisines": [
+      "торжества"
+    ],
+    "price_min": null,
+    "price_max": null,
+    "price_type": null,
+    "price_qualifier": null,
+    "price_raw": "чек не указан",
+    "rating": 5.0,
+    "description": "праздничная, загородный формат у ВНИИССОК.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 55
+  },
+  {
+    "id": 56,
+    "name": "БорщёвЪ",
+    "address": null,
+    "types": [
+      "бар",
+      "кафе"
+    ],
+    "cuisines": [
+      "домашняя",
+      "закуски"
+    ],
+    "price_min": null,
+    "price_max": null,
+    "price_type": null,
+    "price_qualifier": null,
+    "price_raw": "чек не указан",
+    "rating": 5.0,
+    "description": "неформальная, с видом на окрестности у Чикина.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 56
+  },
+  {
+    "id": 57,
+    "name": "Лима",
+    "address": null,
+    "types": [
+      "кафе"
+    ],
+    "cuisines": [
+      "азиатская"
+    ],
+    "price_min": 700,
+    "price_max": 1500,
+    "price_type": "unspecified",
+    "price_qualifier": "range",
+    "price_raw": "700–1500 ₽",
+    "rating": 5.0,
+    "description": "камерная, азиатская кухня и продукты навынос.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 57
+  },
+  {
+    "id": 58,
+    "name": "Токио-City",
+    "address": null,
+    "types": [
+      "ресторан",
+      "суши-бар"
+    ],
+    "cuisines": [
+      "японская",
+      "европейская"
+    ],
+    "price_min": 900,
+    "price_max": 900,
+    "price_type": "unspecified",
+    "price_qualifier": "single",
+    "price_raw": "900 ₽",
+    "rating": 4.9,
+    "description": "сетевая, быстрое обслуживание, работает допоздна.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 58
+  },
+  {
+    "id": 59,
+    "name": "Суши Lime",
+    "address": null,
+    "types": [
+      "суши-бар"
+    ],
+    "cuisines": [
+      "японская"
+    ],
+    "price_min": null,
+    "price_max": null,
+    "price_type": null,
+    "price_qualifier": null,
+    "price_raw": "чек не указан",
+    "rating": 4.9,
+    "description": "камерная, больше про доставку.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 59
+  },
+  {
+    "id": 60,
+    "name": "GetCoffee",
+    "address": null,
+    "types": [
+      "кофейня"
+    ],
+    "cuisines": [
+      "спешелти-кофе"
+    ],
+    "price_min": 150,
+    "price_max": 240,
+    "price_type": "cappuccino",
+    "price_qualifier": "range",
+    "price_raw": "капучино 150–240 ₽",
+    "rating": 4.9,
+    "description": "кофейное комьюнити: аэропресс, v60, турка на песке.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 60
+  },
+  {
+    "id": 61,
+    "name": "Иды сюда",
+    "address": null,
+    "types": [
+      "ресторан"
+    ],
+    "cuisines": [
+      "грузинская",
+      "кавказская"
+    ],
+    "price_min": 1200,
+    "price_max": 1500,
+    "price_type": "unspecified",
+    "price_qualifier": "range",
+    "price_raw": "1200–1500 ₽",
+    "rating": 4.9,
+    "description": "тёплая, душевная.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 61
+  },
+  {
+    "id": 62,
+    "name": "Любава",
+    "address": null,
+    "types": [
+      "столовая",
+      "кафе"
+    ],
+    "cuisines": [
+      "домашняя",
+      "русская"
+    ],
+    "price_min": 299,
+    "price_max": 650,
+    "price_type": "unspecified",
+    "price_qualifier": "range",
+    "price_raw": "299–650 ₽",
+    "rating": 4.9,
+    "description": "простая рабочая столовая.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 62
+  },
+  {
+    "id": 63,
+    "name": "Лаваш",
+    "address": null,
+    "types": [
+      "фастфуд",
+      "кафе"
+    ],
+    "cuisines": [
+      "восточная"
+    ],
+    "price_min": 250,
+    "price_max": 450,
+    "price_type": "unspecified",
+    "price_qualifier": "range",
+    "price_raw": "250–450 ₽",
+    "rating": 4.9,
+    "description": "простая, перекус по-быстрому.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 63
+  },
+  {
+    "id": 64,
+    "name": "Мангал",
+    "address": null,
+    "types": [
+      "шашлычная"
+    ],
+    "cuisines": [
+      "кавказская",
+      "шашлык"
+    ],
+    "price_min": null,
+    "price_max": null,
+    "price_type": null,
+    "price_qualifier": null,
+    "price_raw": "чек не указан",
+    "rating": 4.9,
+    "description": "дымящаяся и пряная.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 64
+  },
+  {
+    "id": 65,
+    "name": "Угольки Restobar",
+    "address": null,
+    "types": [
+      "рестобар",
+      "караоке"
+    ],
+    "cuisines": [
+      "авторская"
+    ],
+    "price_min": null,
+    "price_max": null,
+    "price_type": null,
+    "price_qualifier": null,
+    "price_raw": "чек не указан",
+    "rating": 4.9,
+    "description": "атмосферный лаунж в центре города, кальян.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 65
+  },
+  {
+    "id": 66,
+    "name": "Не Пятница",
+    "address": null,
+    "types": [
+      "паб",
+      "ресторан"
+    ],
+    "cuisines": [
+      "пивная",
+      "закуски"
+    ],
+    "price_min": 1000,
+    "price_max": 2000,
+    "price_type": "unspecified",
+    "price_qualifier": "range",
+    "price_raw": "1000–2000 ₽",
+    "rating": 4.9,
+    "description": "соседский паб без пафоса.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 66
+  },
+  {
+    "id": 67,
+    "name": "Sova",
+    "address": null,
+    "types": [
+      "кальян-бар",
+      "бар"
+    ],
+    "cuisines": [
+      "закуски"
+    ],
+    "price_min": null,
+    "price_max": null,
+    "price_type": null,
+    "price_qualifier": null,
+    "price_raw": "чек не указан",
+    "rating": 4.9,
+    "description": "расслабленная — место для отдыха, уединения или работы.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 67
+  },
+  {
+    "id": 68,
+    "name": "Pizza Express",
+    "address": null,
+    "types": [
+      "пиццерия"
+    ],
+    "cuisines": [
+      "итальянская"
+    ],
+    "price_min": 150,
+    "price_max": 200,
+    "price_type": "unspecified",
+    "price_qualifier": "range",
+    "price_raw": "150–200 ₽",
+    "rating": 4.8,
+    "description": "круглосуточная, на бегу.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 68
+  },
+  {
+    "id": 69,
+    "name": "Лерой",
+    "address": null,
+    "types": [
+      "ресторан",
+      "стейк-хаус"
+    ],
+    "cuisines": [
+      "европейская",
+      "мясная"
+    ],
+    "price_min": 2500,
+    "price_max": 3000,
+    "price_type": "unspecified",
+    "price_qualifier": "range",
+    "price_raw": "2500–3000 ₽",
+    "rating": 4.8,
+    "description": "премиум: панорамный вид, летняя веранда, живая музыка.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 69
+  },
+  {
+    "id": 70,
+    "name": "Руки Вверх!",
+    "address": null,
+    "types": [
+      "караоке-бар",
+      "ресторан"
+    ],
+    "cuisines": [
+      "смешанная"
+    ],
+    "price_min": null,
+    "price_max": null,
+    "price_type": null,
+    "price_qualifier": null,
+    "price_raw": "чек не указан",
+    "rating": 4.8,
+    "description": "ностальгия по 90-м — «бар, клуб и машина времени».",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 70
+  },
+  {
+    "id": 71,
+    "name": "Буханка",
+    "address": null,
+    "types": [
+      "пекарня",
+      "кафе"
+    ],
+    "cuisines": [
+      "выпечка"
+    ],
+    "price_min": null,
+    "price_max": null,
+    "price_type": null,
+    "price_qualifier": null,
+    "price_raw": "чек не указан",
+    "rating": 4.8,
+    "description": "по-домашнему, свежая выпечка у дома.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 71
+  },
+  {
+    "id": 72,
+    "name": "100 Мираторг",
+    "address": null,
+    "types": [
+      "фастфуд"
+    ],
+    "cuisines": [
+      "мясная",
+      "бургеры"
+    ],
+    "price_min": 350,
+    "price_max": 600,
+    "price_type": "unspecified",
+    "price_qualifier": "range",
+    "price_raw": "350–600 ₽",
+    "rating": 4.8,
+    "description": "дорожная точка у трассы М-1.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 72
+  },
+  {
+    "id": 73,
+    "name": "Бонасье",
+    "address": null,
+    "types": [
+      "кафе",
+      "кофейня"
+    ],
+    "cuisines": [
+      "кофе",
+      "десерты"
+    ],
+    "price_min": 500,
+    "price_max": 1000,
+    "price_type": "unspecified",
+    "price_qualifier": "range",
+    "price_raw": "500–1000 ₽",
+    "rating": 4.8,
+    "description": "уютная городская на Каштановой.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 73
+  },
+  {
+    "id": 74,
+    "name": "Джорджиа",
+    "address": null,
+    "types": [
+      "кафе"
+    ],
+    "cuisines": [
+      "грузинская"
+    ],
+    "price_min": 300,
+    "price_max": 500,
+    "price_type": "unspecified",
+    "price_qualifier": "range",
+    "price_raw": "300–500 ₽",
+    "rating": 4.8,
+    "description": "простая: хинкали и хачапури в Трёхгорке.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 74
+  },
+  {
+    "id": 75,
+    "name": "ЭлВи",
+    "address": null,
+    "types": [
+      "пиццерия"
+    ],
+    "cuisines": [
+      "итальянская"
+    ],
+    "price_min": 400,
+    "price_max": 800,
+    "price_type": "unspecified",
+    "price_qualifier": "range",
+    "price_raw": "400–800 ₽",
+    "rating": 4.8,
+    "description": "семейная пиццерия, где удобно с детьми.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 75
+  },
+  {
+    "id": 76,
+    "name": "Pho Cong",
+    "address": null,
+    "types": [
+      "кафе"
+    ],
+    "cuisines": [
+      "вьетнамская"
+    ],
+    "price_min": 750,
+    "price_max": 1500,
+    "price_type": "unspecified",
+    "price_qualifier": "range",
+    "price_raw": "750–1500 ₽",
+    "rating": 4.8,
+    "description": "лёгкая азиатская, фо и роллы.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 76
+  },
+  {
+    "id": 77,
+    "name": "Лавка",
+    "address": null,
+    "types": [
+      "кафе",
+      "пиццерия"
+    ],
+    "cuisines": [
+      "итальянская",
+      "фастфуд"
+    ],
+    "price_min": 250,
+    "price_max": 600,
+    "price_type": "unspecified",
+    "price_qualifier": "range",
+    "price_raw": "250–600 ₽",
+    "rating": 4.8,
+    "description": "по-простому, недорого и с доставкой.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 77
+  },
+  {
+    "id": 78,
+    "name": "Jets",
+    "address": null,
+    "types": [
+      "кальян-бар"
+    ],
+    "cuisines": [
+      "кальяны"
+    ],
+    "price_min": null,
+    "price_max": null,
+    "price_type": null,
+    "price_qualifier": null,
+    "price_raw": "чек не указан",
+    "rating": 4.8,
+    "description": "дружественная кальянная с 9-летним стажем.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 78
+  },
+  {
+    "id": 79,
+    "name": "Хлебофактура",
+    "address": null,
+    "types": [
+      "пекарня"
+    ],
+    "cuisines": [
+      "ремесленный хлеб",
+      "выпечка"
+    ],
+    "price_min": null,
+    "price_max": null,
+    "price_type": null,
+    "price_qualifier": null,
+    "price_raw": "чек не указан",
+    "rating": 5.0,
+    "description": "первая ремесленная пекарня города, бездрожжевой хлеб на закваске.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 79
+  },
+  {
+    "id": 80,
+    "name": "iL Патио",
+    "address": null,
+    "types": [
+      "ресторан",
+      "пиццерия"
+    ],
+    "cuisines": [
+      "итальянская"
+    ],
+    "price_min": 2500,
+    "price_max": null,
+    "price_type": "unspecified",
+    "price_qualifier": "from",
+    "price_raw": "от 2500 ₽",
+    "rating": 4.7,
+    "description": "семейная, сетевая итальянская классика.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 80
+  },
+  {
+    "id": 81,
+    "name": "ПаПан",
+    "address": null,
+    "types": [
+      "пекарня",
+      "кондитерская"
+    ],
+    "cuisines": [
+      "выпечка"
+    ],
+    "price_min": null,
+    "price_max": null,
+    "price_type": null,
+    "price_qualifier": null,
+    "price_raw": "чек не указан",
+    "rating": 4.7,
+    "description": "простая пекарня без пафоса.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 81
+  },
+  {
+    "id": 82,
+    "name": "Шаурма",
+    "address": "Маковского, 2А",
+    "types": [
+      "фастфуд"
+    ],
+    "cuisines": [
+      "восточная"
+    ],
+    "price_min": 300,
+    "price_max": 600,
+    "price_type": "unspecified",
+    "price_qualifier": "range",
+    "price_raw": "300–600 ₽",
+    "rating": 4.7,
+    "description": "на бегу, работает с 8 утра.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 82
+  },
+  {
+    "id": 83,
+    "name": "Лакма",
+    "address": null,
+    "types": [
+      "кафе",
+      "пекарня"
+    ],
+    "cuisines": [
+      "выпечка",
+      "завтраки"
+    ],
+    "price_min": 350,
+    "price_max": 370,
+    "price_type": "unspecified",
+    "price_qualifier": "range",
+    "price_raw": "350–370 ₽",
+    "rating": 4.7,
+    "description": "уютное кафе с выпечкой.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 83
+  },
+  {
+    "id": 84,
+    "name": "Эквадор",
+    "address": null,
+    "types": [
+      "кофейня"
+    ],
+    "cuisines": [
+      "кофе"
+    ],
+    "price_min": 180,
+    "price_max": 300,
+    "price_type": "cappuccino",
+    "price_qualifier": "range",
+    "price_raw": "капучино 180–300 ₽",
+    "rating": 4.7,
+    "description": "простая и приятная, на Ракетчиков.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 84
+  },
+  {
+    "id": 85,
+    "name": "Ковчег",
+    "address": null,
+    "types": [
+      "ресторан",
+      "банкетный зал"
+    ],
+    "cuisines": [
+      "русская",
+      "европейская"
+    ],
+    "price_min": 800,
+    "price_max": 1500,
+    "price_type": "unspecified",
+    "price_qualifier": "range",
+    "price_raw": "800–1500 ₽",
+    "rating": 4.7,
+    "description": "просторная: ресторанный комплекс с кулинарией «24 часа».",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 85
+  },
+  {
+    "id": 86,
+    "name": "Самовар",
+    "address": null,
+    "types": [
+      "кафе",
+      "чайхана"
+    ],
+    "cuisines": [
+      "восточная"
+    ],
+    "price_min": 500,
+    "price_max": 1500,
+    "price_type": "unspecified",
+    "price_qualifier": "range",
+    "price_raw": "500–1500 ₽",
+    "rating": 4.7,
+    "description": "круглосуточная чайхана в Трёхгорке.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 86
+  },
+  {
+    "id": 87,
+    "name": "Кафе-бистро",
+    "address": "Чикина, 3А",
+    "types": [
+      "кафе",
+      "ресторан"
+    ],
+    "cuisines": [
+      "домашняя"
+    ],
+    "price_min": 170,
+    "price_max": 350,
+    "price_type": "unspecified",
+    "price_qualifier": "range",
+    "price_raw": "170–350 ₽",
+    "rating": 4.7,
+    "description": "маленькое бистро, работает почти до утра.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 87
+  },
+  {
+    "id": 88,
+    "name": "Food Max",
+    "address": null,
+    "types": [
+      "фастфуд"
+    ],
+    "cuisines": [
+      "фастфуд"
+    ],
+    "price_min": 50,
+    "price_max": null,
+    "price_type": "unspecified",
+    "price_qualifier": "from",
+    "price_raw": "от 50 ₽",
+    "rating": 4.6,
+    "description": "бюджетная, максимально просто.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 88
+  },
+  {
+    "id": 89,
+    "name": "Кафе мясо",
+    "address": null,
+    "types": [
+      "кафе"
+    ],
+    "cuisines": [
+      "мясная"
+    ],
+    "price_min": null,
+    "price_max": null,
+    "price_type": null,
+    "price_qualifier": null,
+    "price_raw": "чек не указан",
+    "rating": 4.6,
+    "description": "простая, для любителей мяса.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 89
+  },
+  {
+    "id": 90,
+    "name": "Дэнди пицца",
+    "address": null,
+    "types": [
+      "пиццерия"
+    ],
+    "cuisines": [
+      "итальянская"
+    ],
+    "price_min": 500,
+    "price_max": 1500,
+    "price_type": "unspecified",
+    "price_qualifier": "range",
+    "price_raw": "500–1500 ₽",
+    "rating": 4.6,
+    "description": "обычная районная пиццерия в Трёхгорке.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 90
+  },
+  {
+    "id": 91,
+    "name": "Айва",
+    "address": null,
+    "types": [
+      "кафе",
+      "кофейня"
+    ],
+    "cuisines": [
+      "смешанная"
+    ],
+    "price_min": 1000,
+    "price_max": 2000,
+    "price_type": "unspecified",
+    "price_qualifier": "range",
+    "price_raw": "1000–2000 ₽",
+    "rating": 4.6,
+    "description": "мягкий свет, диваны и фоновая музыка — почти антикафе.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 91
+  },
+  {
+    "id": 92,
+    "name": "Симфония",
+    "address": null,
+    "types": [
+      "караоке-клуб",
+      "кафе"
+    ],
+    "cuisines": [
+      "смешанная"
+    ],
+    "price_min": null,
+    "price_max": null,
+    "price_type": null,
+    "price_qualifier": null,
+    "price_raw": "чек не указан",
+    "rating": 4.5,
+    "description": "шумная ночная, днём — детское караоке.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 92
+  },
+  {
+    "id": 93,
+    "name": "Rostic's",
+    "address": null,
+    "types": [
+      "фастфуд"
+    ],
+    "cuisines": [
+      "фастфуд"
+    ],
+    "price_min": 250,
+    "price_max": 250,
+    "price_type": "unspecified",
+    "price_qualifier": "approximate",
+    "price_raw": "около 250 ₽",
+    "rating": 4.5,
+    "description": "сетевая: курица, бургеры, работает до полуночи.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 93
+  },
+  {
+    "id": 94,
+    "name": "Шаурма",
+    "address": "Верхне-Пролетарская, 1Б",
+    "types": [
+      "фастфуд"
+    ],
+    "cuisines": [
+      "восточная"
+    ],
+    "price_min": null,
+    "price_max": null,
+    "price_type": null,
+    "price_qualifier": null,
+    "price_raw": "чек не указан",
+    "rating": 4.5,
+    "description": "круглосуточная, перекус на бегу.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 94
+  },
+  {
+    "id": 95,
+    "name": "Алькор",
+    "address": null,
+    "types": [
+      "столовая"
+    ],
+    "cuisines": [
+      "домашняя"
+    ],
+    "price_min": 280,
+    "price_max": 450,
+    "price_type": "unspecified",
+    "price_qualifier": "range",
+    "price_raw": "280–450 ₽",
+    "rating": 4.5,
+    "description": "будничная столовая на Можайском, только будни.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 95
+  },
+  {
+    "id": 96,
+    "name": "Farш",
+    "address": null,
+    "types": [
+      "бургерная"
+    ],
+    "cuisines": [
+      "американская"
+    ],
+    "price_min": 1200,
+    "price_max": null,
+    "price_type": "unspecified",
+    "price_qualifier": "from",
+    "price_raw": "от 1200 ₽",
+    "rating": 4.2,
+    "description": "сетевая бургерная, живо и шумно.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 96
+  },
+  {
+    "id": 97,
+    "name": "Доброе кафе",
+    "address": null,
+    "types": [
+      "столовая"
+    ],
+    "cuisines": [
+      "домашняя"
+    ],
+    "price_min": null,
+    "price_max": null,
+    "price_type": null,
+    "price_qualifier": null,
+    "price_raw": "чек не указан",
+    "rating": 3.5,
+    "description": "скромная рабочая столовая, только будни.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 97
+  },
+  {
+    "id": 98,
+    "name": "Шашлычный двор",
+    "address": null,
+    "types": [
+      "шашлычная"
+    ],
+    "cuisines": [
+      "кавказская"
+    ],
+    "price_min": 500,
+    "price_max": 600,
+    "price_type": "unspecified",
+    "price_qualifier": "range",
+    "price_raw": "500–600 ₽",
+    "rating": 4.4,
+    "description": "дымная и простая.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 98
+  },
+  {
+    "id": 99,
+    "name": "Биг-Бен",
+    "address": null,
+    "types": [
+      "ресторан",
+      "караоке"
+    ],
+    "cuisines": [
+      "европейская"
+    ],
+    "price_min": 1300,
+    "price_max": 1500,
+    "price_type": "unspecified",
+    "price_qualifier": "range",
+    "price_raw": "1300–1500 ₽",
+    "rating": 4.4,
+    "description": "банкетная, известен у одинцовцев торжествами.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 99
+  },
+  {
+    "id": 100,
+    "name": "Поле",
+    "address": null,
+    "types": [
+      "кафе",
+      "кофейня"
+    ],
+    "cuisines": [
+      "фастфуд",
+      "кофе"
+    ],
+    "price_min": 200,
+    "price_max": 350,
+    "price_type": "unspecified",
+    "price_qualifier": "range",
+    "price_raw": "200–350 ₽",
+    "rating": 4.4,
+    "description": "бюджетная и спокойная на Северной.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 100
+  },
+  {
+    "id": 101,
+    "name": "Шампур",
+    "address": null,
+    "types": [
+      "кафе"
+    ],
+    "cuisines": [
+      "кавказская"
+    ],
+    "price_min": 700,
+    "price_max": 1000,
+    "price_type": "unspecified",
+    "price_qualifier": "range",
+    "price_raw": "700–1000 ₽",
+    "rating": 4.3,
+    "description": "простая шашлычная в Трёхгорке.",
+    "source": "Рестораны Сведения-2.docx",
+    "source_entry": 101
+  }
+]
